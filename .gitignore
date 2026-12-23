@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# 环境与临时文件
+.env
+*.tmp
+outputs/run_log.txt
+.DS_Store
+Thumbs.db
+
+# 未整理的原始附件暂存区（含组员姓名版本，不公开）
+_incoming/
